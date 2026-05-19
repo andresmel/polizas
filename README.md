@@ -110,9 +110,9 @@ H2 Database          → Base de datos en memoria
 Utilizando IDE de desarrollo eclipse o Intellij
 
 ## seguridad
-
-Api key 
-
+Todos los endpoints requieren el header:
+x-api-key: 123456
+Sin este header la API retorna 401 Unauthorized.
 
 ## Reglas de negocio
 
